@@ -1,1 +1,0 @@
-Práctica Evaluable 2: Serialización y Tipos de Acceso en Archivos
